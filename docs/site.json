@@ -1,0 +1,45 @@
+{
+ "repo": "arai-sarai-data/hojokin-sonogo",
+ "title": "補助金をもらった会社は、その後どうなったか",
+ "title_en": "After the Subsidy: Where Did the Companies Go?",
+ "short": "補助金をもらった会社は、その後どうなったか",
+ "short_en": "After the Subsidy: Where Did the Companies Go?",
+ "tagline": "コロナ後の中小企業を支えた「事業再構築補助金」。採択された会社を国税庁の法人番号データと照らし合わせ、すでに登記上消えた会社を数えました。",
+ "tagline_en": "For Japan's post-COVID Business Restructuring Subsidy, we matched every adopted company against the National Tax Agency's corporate register and counted those that have since closed.",
+ "color": "#e8590c",
+ "hashtags": [
+  "補助金",
+  "事業再構築補助金"
+ ],
+ "langs": [
+  "ja",
+  "en",
+  "zh",
+  "ko",
+  "es"
+ ],
+ "search": {
+  "placeholder": "会社名・支援機関・都道府県で検索",
+  "placeholder_en": "Search"
+ },
+ "about": {
+  "what": "事業再構築補助金の採択結果（公式の採択者一覧PDF）に載っている法人番号を、国税庁の法人番号公表サイトの全件データと突き合わせ、採択後に清算結了・登記官による閉鎖などで登記上なくなった会社を数えています。",
+  "method": "消滅率＝採択された法人のうち、採択日より後に法人番号データ上で閉鎖された法人の割合。閉鎖事由のうち「合併による解散等」は失敗ではないので別に数えます。",
+  "notes": [
+   "採択＝補助金の交付が決まったことではありません。採択後に辞退した会社や、実際には補助金を受け取っていない会社も含まれます。",
+   "倒産や休業をしていても、清算が終わる（清算結了）まで法人番号データ上は閉鎖になりません。実際に事業をやめた会社はこの数字より多いと考えられます。",
+   "個人事業主は法人番号がないため対象外です。",
+   "会社が消えたことは、補助金の不正を意味しません。"
+  ]
+ },
+ "contact": "arai-sarai-data@proton.me",
+ "title_zh": "拿到补贴的公司后来怎样了",
+ "tagline_zh": "日本的“事业重构补贴”。我们将所有获批公司与国税厅的法人编号数据比对，统计了此后已在登记上消失的公司。",
+ "short_zh": "拿到补贴的公司后来怎样了",
+ "title_ko": "보조금을 받은 회사는 그 후 어떻게 됐나",
+ "tagline_ko": "일본의 ‘사업재구축 보조금’. 채택된 회사를 국세청 법인번호 데이터와 대조해, 이후 등기상 사라진 회사를 세었습니다.",
+ "short_ko": "보조금을 받은 회사는 그 후 어떻게 됐나",
+ "title_es": "Después de la subvención: ¿qué fue de las empresas?",
+ "tagline_es": "Cruzamos todas las empresas seleccionadas por la Subvención de Reestructuración de Japón con el registro mercantil de la Agencia Tributaria y contamos las que ya cerraron.",
+ "short_es": "Después de la subvención: ¿qué fue de las empresas?"
+}
